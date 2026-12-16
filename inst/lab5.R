@@ -8,7 +8,7 @@ head(starwars)
 
 starwars_filtered <- starwars %>%
   select(name, species, height, mass) %>%
-  filter(!is.na(species), is.na(height), height > 100) %>%
+  filter(!is.na(species), !is.na(height), height > 100) %>%
   arrange(desc(height))
 
 head(starwars_filtered)
