@@ -20,7 +20,7 @@ corrplot(cor_matrix, method = "circle")
 
 simple_model <- lm(medv ~ lstat, data = Boston)
 summary (simple_model)
-multiple_model <- 1m(medv ~ lstat * rm, data = Boston)
+multiple_model <- lm(medv ~ lstat * rm, data = Boston)
 summary (multiple_model)
 
 adjusted_R2 <- summary (multiple_model)$adj.r.squared
